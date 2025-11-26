@@ -1,0 +1,48 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnpm-store
+
+# Environment variables (NEVER commit real secrets!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Build & logs
+dist/
+build/
+*.log
+logs/
+
+# Docker
+Dockerfile.*          # ignore alternate Dockerfiles
+.dockerignore
+docker-compose.yml
+docker-compose.*.yml
+
+# Render & deployment
+.render/
+render.yaml
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*~
+
+# Stripe / testing
+test/
+__tests__/
+*.test.js
+
+# Optional: if you keep your Stripe secret locally for testing
+stripe_secret_key.txt
+webhook_secret.txt
